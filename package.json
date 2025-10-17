@@ -1,0 +1,17 @@
+{
+  "name": "my-site",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc && cp src/index.html src/style.css dist/",
+    "start": "npx serve dist"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^5.4.296",
+    "tesseract.js": "^6.0.1"
+  }
+}
